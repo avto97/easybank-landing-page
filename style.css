@@ -1,3 +1,4 @@
+@import url("https://fonts.googleapis.com/css2?family=Public+Sans:ital,wght@0,100..900;1,100..900&display=swap");
 * {
   margin: 0;
   padding: 0;
@@ -10,4 +11,75 @@ html {
 
 body {
   min-height: 100vh;
+  max-width: 1440px;
+  margin-inline: auto;
+  font-family: "Public Sans", sans-serif;
+}
+header {
+  display: flex;
+  padding-block: 30px;
+  justify-content: space-between;
+  padding-left: 165px;
+  padding-right: 165px;
+}
+nav {
+  display: flex;
+}
+nav > ul {
+  list-style: none;
+  display: flex;
+  gap: 36px;
+}
+nav li {
+  color: #9597a5;
+  width: 39px;
+  height: 16px;
+  font-size: 14px;
+  font-weight: 400;
+  letter-spacing: -0.108px;
+}
+main {
+}
+
+.container {
+}
+.container h2 {
+  width: 389px;
+  height: 128px;
+  color: #2d314d;
+  font-size: 56px;
+  font-weight: 400;
+  line-height: 64px;
+  letter-spacing: -1px;
+  font-style: italic;
+}
+.container p {
+  width: 447px;
+  height: 84px;
+
+  color: #9597a5;
+  font-size: 18px;
+  font-weight: 400;
+  line-height: 28px;
+  letter-spacing: -0.281px;
+}
+.container button {
+  display: flex;
+  justify-content: center;
+  text-align: center;
+  width: 163px;
+  height: 44px;
+  font-size: 14px;
+  font-weight: 700;
+  line-height: 28px;
+  color: #ffffff;
+  background-color: #30c88f;
+  border-radius: 22px;
+  padding: 5px;
+  border: 1px solid #30c88f;
+}
+.working {
+  position: relative;
+  bottom: 300px;
+  left: 600px;
 }
