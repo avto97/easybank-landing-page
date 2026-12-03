@@ -144,3 +144,18 @@ main {
 video {
   width: 100%;
 }
+.list {
+  padding-left: 165px;
+}
+.list h3 {
+  color: #2d314d;
+  font-size: 48px;
+  font-weight: 400;
+  line-height: 100%;
+}
+.list ul {
+  color: #2d314d;
+  font-size: 32px;
+  font-weight: 400;
+  line-height: 150%;
+}
