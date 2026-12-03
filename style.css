@@ -14,6 +14,7 @@ body {
   max-width: 1440px;
   margin-inline: auto;
   font-family: "Public Sans", sans-serif;
+  background-color: #fafafa;
 }
 header {
   display: flex;
@@ -21,6 +22,7 @@ header {
   justify-content: space-between;
   padding-left: 165px;
   padding-right: 165px;
+  background-color: #ffffff;
 }
 nav {
   display: flex;
@@ -42,6 +44,8 @@ main {
 }
 
 .container {
+  padding-left: 165px;
+  margin-top: 81px;
 }
 .container h2 {
   width: 389px;
@@ -52,11 +56,12 @@ main {
   line-height: 64px;
   letter-spacing: -1px;
   font-style: italic;
+  margin-bottom: 24px;
 }
 .container p {
   width: 447px;
   height: 84px;
-
+  margin-bottom: 44px;
   color: #9597a5;
   font-size: 18px;
   font-weight: 400;
@@ -80,6 +85,6 @@ main {
 }
 .working {
   position: relative;
-  bottom: 300px;
-  left: 600px;
+  bottom: 350px;
+  left: 500px;
 }
