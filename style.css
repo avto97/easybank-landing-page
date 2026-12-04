@@ -196,3 +196,61 @@ video {
 .styled-table tbody tr {
   border-bottom: 1px solid #e0e0e0;
 }
+.audio {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+}
+.latest h3 {
+  padding-left: 165px;
+  margin-top: 60px;
+  color: #2d314d;
+  font-size: 40px;
+  font-weight: 300;
+  line-height: 64px;
+  letter-spacing: -0.714px;
+}
+.articles {
+  margin-top: 100px;
+  gap: 100px;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  text-align: center;
+}
+.articles > div {
+  max-width: 306px;
+}
+.articles img {
+  width: 306px;
+  height: 212.81px;
+}
+.articles h2 {
+  display: flex;
+  margin-top: 20px;
+  color: #9597a5;
+  font-size: 10px;
+  font-weight: 400;
+  line-height: 18px;
+  letter-spacing: -0.156px;
+}
+.articles h3 {
+  display: flex;
+  text-align: left;
+  margin-top: 20px;
+  color: #2d314d;
+  font-size: 24px;
+  font-weight: 300;
+  line-height: 28px;
+  letter-spacing: -0.429px;
+  margin-bottom: 25px;
+}
+.articles p {
+  display: flex;
+  text-align: left;
+  color: #9597a5;
+  font-size: 16px;
+  font-weight: 400;
+  line-height: 26px;
+  letter-spacing: -0.25px;
+}
