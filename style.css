@@ -40,15 +40,13 @@ nav li {
   font-weight: 400;
   letter-spacing: -0.108px;
 }
-main {
-}
 
 .container {
   padding-left: 165px;
   margin-top: 81px;
   display: flex;
 }
-.container h2 {
+.container h1 {
   width: 389px;
   height: 128px;
   color: #2d314d;
@@ -74,7 +72,7 @@ main {
   justify-content: center;
   text-align: center;
   width: 163px;
-  height: 44px;
+  height: 40px;
   font-size: 14px;
   font-weight: 700;
   line-height: 28px;
@@ -138,20 +136,28 @@ main {
   display: flex;
   justify-content: center;
   margin-inline: auto;
-  padding-inline: 165px;
+  padding-inline: 50px;
 }
 
 video {
   width: 100%;
 }
+.listing {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+}
 .list {
   padding-left: 165px;
+  margin-top: 208px;
+  margin-bottom: 200px;
 }
-.list h1 {
+.list h2 {
   color: #2d314d;
   font-size: 48px;
   font-weight: 400;
   line-height: 100%;
+  margin-bottom: 25px;
 }
 .list ul {
   color: #2d314d;
@@ -159,6 +165,34 @@ video {
   font-weight: 400;
   line-height: 150%;
 }
-.listing {
-  border: 1px solid black;
+
+.styled-table {
+  width: 100%;
+  max-width: 700px;
+  margin: 0 auto;
+  border-collapse: collapse;
+  background-color: #ffffff;
+  box-shadow: 0 4px 12px rgba(0, 0, 0, 0.12);
+  font-size: 16px;
+}
+
+.styled-table thead tr {
+  background-color: #36c489;
+  color: #ffffff;
+  text-align: left;
+}
+
+.styled-table th {
+  padding: 15px 18px;
+  font-weight: bold;
+  letter-spacing: 0.5px;
+}
+
+.styled-table td {
+  padding: 14px 18px;
+  color: #222222;
+}
+
+.styled-table tbody tr {
+  border-bottom: 1px solid #e0e0e0;
 }
