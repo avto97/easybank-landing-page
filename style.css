@@ -27,6 +27,9 @@ header {
 nav {
   display: flex;
 }
+nav img {
+  display: none;
+}
 nav > ul {
   list-style: none;
   display: flex;
@@ -373,4 +376,331 @@ footer {
 .socials {
   display: flex;
   gap: 15px;
+}
+@media (max-width: 1440px) {
+  .container {
+    display: flex;
+    flex-direction: column-reverse;
+  }
+  .articles {
+    display: flex;
+    flex-direction: column-reverse;
+  }
+  .banking {
+    display: flex;
+    flex-direction: column-reverse;
+  }
+}
+@media (max-width: 720px) {
+  nav ul {
+    display: none;
+  }
+  .listing {
+    display: flex;
+    flex-wrap: wrap;
+    margin-bottom: 165px;
+    padding-left: 165px;
+  }
+}
+@media (max-width: 720px) {
+  body {
+    width: 100%;
+    min-height: 100vh;
+    overflow-x: hidden;
+  }
+
+  header {
+    padding: 20px;
+    align-items: center;
+  }
+
+  nav {
+    align-items: center;
+  }
+
+  nav ul {
+    display: none;
+  }
+
+  nav img {
+    display: block;
+    width: 24px;
+    height: 24px;
+  }
+
+  .container {
+    flex-direction: column;
+    padding: 20px;
+    margin-top: 30px;
+    align-items: center;
+    text-align: center;
+  }
+
+  .container .working {
+    width: 100%;
+    max-width: 400px;
+    height: auto;
+    margin-bottom: 30px;
+  }
+
+  .container h1 {
+    width: 100%;
+    height: auto;
+    font-size: 36px;
+    line-height: 42px;
+    margin-bottom: 20px;
+  }
+
+  .container p {
+    width: 100%;
+    height: auto;
+    font-size: 15px;
+    line-height: 25px;
+    margin-bottom: 30px;
+  }
+
+  .container button {
+    margin: 0 auto;
+  }
+
+  .whyeasy {
+    padding: 20px;
+    margin-top: 60px;
+    text-align: center;
+  }
+
+  .whyeasy h2 {
+    font-size: 30px;
+    line-height: 38px;
+    margin-bottom: 20px;
+  }
+
+  .whyeasy p {
+    width: 100%;
+    height: auto;
+    font-size: 15px;
+    line-height: 25px;
+    margin-bottom: 30px;
+  }
+
+  .banking {
+    flex-direction: column;
+    padding: 20px;
+    gap: 40px;
+    text-align: center;
+  }
+
+  .banking img {
+    margin-bottom: 20px;
+  }
+
+  .banking h3 {
+    font-size: 22px;
+    margin-bottom: 15px;
+  }
+
+  .banking p {
+    font-size: 15px;
+    line-height: 25px;
+  }
+
+  .videosection {
+    margin-top: 60px;
+    padding-inline: 20px;
+    width: 100%;
+  }
+
+  video {
+    width: 100%;
+    height: auto;
+  }
+
+  .listing {
+    flex-direction: column;
+    flex-wrap: nowrap;
+    padding: 20px;
+    gap: 30px;
+    margin-bottom: 60px;
+  }
+
+  .list {
+    padding-left: 0;
+    margin-top: 40px;
+    margin-bottom: 20px;
+    width: 100%;
+  }
+
+  .list h2 {
+    font-size: 36px;
+    margin-bottom: 20px;
+  }
+
+  .list ul {
+    font-size: 20px;
+    line-height: 1.8;
+    padding-left: 25px;
+  }
+
+  .styled-table {
+    width: 100%;
+    max-width: 100%;
+    font-size: 12px;
+  }
+
+  .styled-table th {
+    padding: 10px 6px;
+    font-size: 11px;
+  }
+
+  .styled-table td {
+    padding: 10px 6px;
+    font-size: 12px;
+  }
+
+  .audio {
+    padding: 20px;
+    width: 100%;
+  }
+
+  .audio audio {
+    width: 100%;
+  }
+
+  .latest h3 {
+    padding: 0 20px;
+    margin-top: 60px;
+    font-size: 32px;
+    line-height: 40px;
+    text-align: center;
+  }
+
+  .articles {
+    flex-direction: column;
+    margin-top: 40px;
+    padding: 20px;
+    gap: 40px;
+  }
+
+  .articles > div {
+    width: 100%;
+    max-width: 400px;
+  }
+
+  .articles img {
+    width: 100%;
+    height: auto;
+    border-radius: 8px;
+  }
+
+  .articles h2 {
+    margin-top: 15px;
+    font-size: 12px;
+  }
+
+  .articles h3 {
+    font-size: 20px;
+    line-height: 26px;
+    margin-top: 10px;
+    margin-bottom: 15px;
+  }
+
+  .articles p {
+    font-size: 14px;
+    line-height: 24px;
+  }
+
+  .contact {
+    padding: 20px;
+    margin-top: 60px;
+    width: 100%;
+  }
+
+  form {
+    width: 100%;
+    max-width: 100%;
+    padding: 24px 20px;
+  }
+
+  form h2 {
+    font-size: 28px;
+    margin-bottom: 25px;
+  }
+
+  .first-name,
+  .last-name {
+    flex-direction: column;
+    gap: 16px;
+    margin-top: 20px;
+  }
+
+  .first-name div,
+  .last-name div {
+    width: 100%;
+  }
+
+  input {
+    width: 100%;
+    padding: 12px;
+  }
+
+  textarea {
+    width: 100%;
+    padding: 12px;
+  }
+
+  .check-box-section {
+    gap: 12px;
+    padding-left: 0;
+    margin-top: 30px;
+    align-items: flex-start;
+  }
+
+  input[type="checkbox"] {
+    width: 18px;
+    min-width: 18px;
+    margin-top: 3px;
+  }
+
+  .check-box-section label {
+    font-size: 14px;
+    line-height: 22px;
+  }
+
+  .contact button {
+    width: 100%;
+    margin-top: 30px;
+  }
+
+  footer {
+    flex-direction: column;
+    align-items: center;
+    gap: 30px;
+    padding: 40px 20px;
+  }
+
+  .socials {
+    justify-content: center;
+    gap: 20px;
+  }
+}
+
+@media (max-width: 375px) {
+  .container h1 {
+    font-size: 30px;
+    line-height: 36px;
+  }
+
+  .whyeasy h2 {
+    font-size: 26px;
+  }
+
+  .latest h3 {
+    font-size: 28px;
+  }
+
+  .styled-table th,
+  .styled-table td {
+    padding: 8px 4px;
+    font-size: 10px;
+  }
 }
