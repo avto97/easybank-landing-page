@@ -254,3 +254,123 @@ video {
   line-height: 26px;
   letter-spacing: -0.25px;
 }
+.contact h2 {
+  color: var(--color-grey-900, #2a4144);
+  font-size: var(--font-size-heading, 32px);
+  font-weight: 700;
+  line-height: 100%;
+  letter-spacing: -1px;
+}
+.contact {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  margin-top: 100px;
+}
+label {
+  font-size: 16px;
+  color: #2a4144;
+}
+input {
+  border-radius: 8px;
+  outline: none;
+  border: 1px solid #86a2a5;
+  padding: 12px 24px;
+}
+span {
+  color: #0c7d69;
+}
+
+form {
+  background-color: white;
+  padding: 40px;
+  border-radius: 16px;
+  width: 736px;
+  min-height: 100px;
+}
+form h2 {
+  font-weight: 700;
+  font-size: 32px;
+  color: #2a4144;
+  margin-bottom: 32px;
+}
+.first-name {
+  min-height: 50px;
+  display: flex;
+  flex-direction: row;
+  gap: 16px;
+}
+.first-name div {
+  min-height: 50px;
+  width: 100%;
+  display: flex;
+  flex-direction: column;
+  gap: 8px;
+}
+.last-name {
+  min-height: 50px;
+  margin-top: 24px;
+  display: flex;
+  flex-direction: row;
+  gap: 16px;
+}
+.last-name div {
+  min-height: 50px;
+  width: 100%;
+  display: flex;
+  flex-direction: column;
+  gap: 8px;
+}
+.email-section {
+  display: flex;
+  flex-direction: column;
+  margin-top: 24px;
+  gap: 8px;
+}
+
+.message-section {
+  margin-top: 24px;
+  display: flex;
+  flex-direction: column;
+  gap: 8px;
+}
+textarea {
+  resize: none;
+  height: 105px;
+  border-radius: 8px;
+  border: 1px solid #86a2a5;
+  outline: 0;
+  padding: 12px 24px;
+}
+.check-box-section {
+  margin-top: 40px;
+  display: flex;
+  gap: 19px;
+  padding-left: 10px;
+}
+button {
+  padding: 16px;
+  width: 100%;
+  margin-top: 40px;
+  border-radius: 8px;
+  border: none;
+  background-color: #30c88f;
+  color: white;
+  font-size: 18px;
+  font-weight: 700;
+}
+input[type="checkbox"] {
+  accent-color: green;
+}
+footer {
+  display: flex;
+  padding-block: 30px;
+  justify-content: space-between;
+  padding-left: 165px;
+  padding-right: 165px;
+  background-color: #2d314d;
+}
+.socials {
+  display: flex;
+  gap: 15px;
+}
